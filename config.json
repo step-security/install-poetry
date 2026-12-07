@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "snok/install-poetry",
+    "synced_tag": "v1.4.2",
+    "synced_commit": "a783c322200f0519c7926aa6faa857c4e23e9263",
+    "archived": false
+  }
+}
